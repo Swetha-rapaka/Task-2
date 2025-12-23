@@ -1,1 +1,4 @@
+<<<<<<< HEAD
 i maste
+i file
+>>>>>>> first

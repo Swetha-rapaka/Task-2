@@ -1,1 +1,4 @@
+<<<<<<< HEAD
 e master
+e file
+>>>>>>> first

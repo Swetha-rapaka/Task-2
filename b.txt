@@ -1,1 +1,4 @@
+<<<<<<< HEAD
 b master
+B file
+>>>>>>> first

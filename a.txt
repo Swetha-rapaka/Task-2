@@ -1,1 +1,4 @@
+<<<<<<< HEAD
 a master
+A file
+>>>>>>> first
